@@ -5,8 +5,6 @@ import { Switch } from "./ui/switch";
 import { UserIcon, Fan } from "lucide-react";
 
 const DeepSeek = ({ modelEnabled, setModelEnabled }) => {
-  // const [isExpanded, setIsExpanded] = useState(true);
-
   return (
     <div
       className={`border-x border-amber-500 shadow-lg transition-all duration-300
